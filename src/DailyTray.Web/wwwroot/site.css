@@ -61,7 +61,7 @@ article {
   font-weight: 600;
 }
 
-.label.sesame { background: #f3b33d; border-color: #f3b33d; font-size: 20px; }
+.label.sesame { background: #f3b33d; border-color: #f3b33d; font-size: 24px; }
 
 .school, .order { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
 .order { padding: 16px 22px; background: #e4ece3; border-radius: 14px; }
